@@ -29,7 +29,7 @@ QUERY: [`Q1_avg_shipping_delay.sql`](./Q1_avg_shipping_delay.sql)
 
 #### Visualization:
 
-![Average Shipping Delay](./images/Q1_Avg_ship_delay.png)
+![Average Shipping Delay](./Images/Q1_Avg_ship_delay.png)
 
 #### Key Findings:
 - The average shipping delay across all orders is 2.30 days.
@@ -45,7 +45,7 @@ QUERY: [`Q2_avg_products_shipping_delay.sql`](./Q2_avg_products_shipping_delay.s
 
 #### Visualization:
 
-![Average Shipping Delay by Product](./images/Q2_Delay_by_product.png)
+![Average Shipping Delay by Product](./Images/Q2_Delay_by_product.png)
 
 #### Key Findings:
 - Monitors have the longest average shipping delay of 4 days, followed by Webcams, Keyboards & Laptops. Mice have the shortest delay of 0.5 days.
@@ -62,7 +62,7 @@ QUERY: [`Q3_avg_city_shipping_delay.sql`](./Q3_avg_city_shipping_delay.sql)
 
 #### Visualization:
 
-![Average Shipping Delay by City](./images/Q3_Delay_by_city.png)
+![Average Shipping Delay by City](./Images/Q3_Delay_by_city.png)
 
 #### Key Findings:
 - San Antonio shows the longest average shipping delay at 7 days, followed by Houston and Chicago. 
@@ -80,7 +80,7 @@ QUERY: [`Q4_are_certain_payment_methods_tied_to_longer_delays.sql`](./Q4_are_cer
 
 #### Visualization:
 
-![Average Shipping Delay by Payment Method](./images/Q4_Delay_by_payment_method.png)
+![Average Shipping Delay by Payment Method](./Images/Q4_Delay_by_payment_method.png)
 
 #### Key Findings:
 - Payments made via Debit Cards experience longer than average shipping delays.
@@ -97,7 +97,7 @@ QUERY: [`Q5_do_high_value_orders_take_longer_to_ship.sql`](./Q5_do_high_value_or
 
 #### Visualization:
 
-<img src="./images/Q5_Delay_by_value.png" alt="Average Shipping Delay by Order Value" height="350">
+<img src="./Images/Q5_Delay_by_value.png" alt="Average Shipping Delay by Order Value" height="350">
 
 #### Key Findings:
 - High value orders show the longest delay at 3.67 days.
@@ -114,7 +114,7 @@ QUERY: [`Q6_orders_are_delayed_more_than_3_days.sql`](./Q6_orders_are_delayed_mo
 
 #### Visualization:
 
-![Delay % over 3 days](./images/Q6_Delay_%_over_3_days.png)
+![Delay % over 3 days](./Images/Q6_Delay_%_over_3_days.png)
 
 #### Key Findings:
 - 20% of all orders show a delay of over 3 days.
@@ -130,7 +130,7 @@ QUERY: [`Q7_join_orders_with_customers.sql`](./Q7_join_orders_with_customers.sql
 
 #### Visualization:
 
-![Average Shipping Delay by Customer](./images/Q7_Delay_by_customer.png)
+![Average Shipping Delay by Customer](./Images/Q7_Delay_by_customer.png)
 
 #### Key Findings:
 - John has the longest shipping delay of 13 days.
@@ -148,7 +148,7 @@ QUERY: [`Q8_which_customers_have_more_than_1_order_delayed_at_least_3_days.sql`]
 
 #### Visualization:
 
-![Total Orders delayed by Customer](./images/Q8_Orders_delayed_by_customer.png)
+![Total Orders delayed by Customer](./Images/Q8_Orders_delayed_by_customer.png)
 
 #### Key Findings:
 - Both Daniel and Sarah have 50 orders with order delays.
@@ -164,7 +164,7 @@ QUERY: [`Q9_which_customers_are_most_at_risk_of_churn.sql`](./Q9_which_customers
 
 #### Visualization:
 
-![Delay by Risk Category](./images/Q9_Delay_by_risk_category.png)
+![Delay by Risk Category](./Images/Q9_Delay_by_risk_category.png)
 
 #### Key Findings:
 - Low risk customers experience the longest shipping delays at 4.
@@ -217,4 +217,4 @@ Visualization: Generated using external tools - Microsoft Power Bi
 
 #### Dashboard Visualization:
 
-<img src="./images/Dashboard.png" alt="Shipping Delays & Customer Churn" height="350">
+<img src="./Images/Dashboard.png" alt="Shipping Delays & Customer Churn" height="350">
