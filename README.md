@@ -114,7 +114,7 @@ QUERY: [`Q6_orders_are_delayed_more_than_3_days.sql`](./Q6_orders_are_delayed_mo
 
 #### Visualization:
 
-![Delay % over 3 days](./Images/Q6_Delay_%_over_3_days.png)
+![Delay % over 3 days](./Images/Q6_Delay_%25_over_3_days.png)
 
 #### Key Findings:
 - 20% of all orders show a delay of over 3 days.
